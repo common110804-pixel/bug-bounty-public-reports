@@ -1,6 +1,6 @@
 # HackerOne Public Reports Snapshot
 
-Generated: 2026-12-16T06:46:06.156114+00:00
+Generated: 2026-12-16T21:54:10.524237+00:00
 
 1. [Unauthenticated exposure of GatherPress online meeting URL via registered REST post meta (gatherpress_online_event_link)](https://hackerone.com/reports/4032763)
    - Program: WordPress | Upvotes: 8 | Bounty: $0.00 | Type: Improper Access Control - Generic
